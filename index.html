@@ -41,6 +41,7 @@
         background-size: cover;
         background-position: center;
         background-attachment: fixed;
+        -webkit-background-attachment: scroll;
     }
 
     .bg-section::before {
@@ -1490,6 +1491,13 @@
         color: rgba(200, 216, 184, 0.5);
         font-style: italic;
     }/* ── RESPONSIVE ── */
+
+    @media (max-width: 1024px) {
+        .bg-section {
+            background-attachment: scroll;
+            -webkit-background-attachment: scroll;
+        }
+    }
 
     @media (max-width: 900px) {
         .scale-spectrum {
