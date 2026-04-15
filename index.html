@@ -1188,6 +1188,71 @@
         color: rgba(107, 140, 90, 0.5);
         font-size: 0.9rem;
         flex-shrink: 0;
+    }/* ── FIELD LEGEND ── */
+
+    .field-legend {
+        margin-top: 4rem;
+        max-width: 900px;
+        margin-left: auto;
+        margin-right: auto;
+        border: 1px solid rgba(200, 216, 184, 0.15);
+        border-radius: 2px;
+        background: rgba(0, 0, 0, 0.25);
+        padding: 2rem 2.5rem;
+    }
+
+    .fl-header {
+        font-family: 'Syne', sans-serif;
+        font-size: 0.62rem;
+        letter-spacing: 0.22em;
+        text-transform: uppercase;
+        color: var(--sage);
+        margin-bottom: 1.8rem;
+        padding-bottom: 1rem;
+        border-bottom: 1px solid rgba(107, 140, 90, 0.2);
+    }
+
+    .fl-items {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        gap: 1.5rem;
+    }
+
+    .fl-item {
+        padding-left: 0.8rem;
+        border-left: 1px solid rgba(107, 140, 90, 0.25);
+    }
+
+    .fl-item--center {
+        border-left-color: rgba(200, 216, 184, 0.4);
+    }
+
+    .fl-name {
+        font-family: 'Syne', sans-serif;
+        font-size: 0.65rem;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--mist);
+        margin-bottom: 0.5rem;
+    }
+
+    .fl-desc {
+        font-size: 0.82rem;
+        line-height: 1.65;
+        color: rgba(244, 240, 230, 0.5);
+        font-weight: 300;
+    }
+
+    @media (max-width: 900px) {
+        .fl-items {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+
+    @media (max-width: 600px) {
+        .fl-items {
+            grid-template-columns: 1fr;
+        }
     }/* ── ENGINE SECTION ── */
 
     #engine {
@@ -1633,7 +1698,7 @@
                 <br>
                 Migration
             </h1>
-            <p class="hero-subtitle">Exploring migration not only as movement across borders, but as a deeper shift in belonging and identity — particularly in relation to the natural world.</p>
+            <p class="hero-subtitle">Exploring migration not only as movement across borders, but as a deeper shift in belonging — especially in relation to land, ecology, memory, and the living world.</p>
             <div class="hero-meta">
                 <div class="hero-meta-item">
 
@@ -1683,25 +1748,23 @@
                             The installation does not define who people are.
                     <br>
 
-                            It shows them where they are within a shifting landscape of connection, disconnection, and possible return.
+                            It helps them recognize where they are within a shifting landscape of belonging, estrangement, and possible return.
                           
                 </blockquote>
             </div>
             <div class="about-right reveal">
                 <p>
-                    As more people move into urban, technological, and mediated environments, their relationship to 
-                    <strong>land, ecology, and embodied ways of living</strong>
-                     becomes increasingly fragmented.
+                    Migration is often understood only in its literal sense: the movement of people across borders. But this project also looks at another condition that many people in modern life can recognize, even if they have never crossed a national border: 
+                    <strong>ecological disconnection</strong>
+                    .
                 </p>
-                <p>Migration, in this sense, reflects a broader condition of disconnection — from place, from memory, and from more-than-human systems.</p>
+                <p>As more people move into urban, technological, and mediated environments, they can become separated from land, seasonal rhythms, ancestral memory, and embodied ways of living. Many cultures still hold deep relationships with place. But across modern life, there is a strong movement away from direct ecological belonging and toward forms of alienation that are harder to name.</p>
                 <p>
-                    StoryField: Migration makes this condition 
-                    <strong>visible</strong>
-                    . It transforms personal experiences into a shared, living field — allowing participants to see how individual perceptions of belonging, displacement, and identity form 
-                    <strong>collective patterns</strong>
-                     that would otherwise remain invisible.
+                    StoryField: Migration explores that wider field of disconnection in order to 
+                    <strong>widen our felt understanding of migration itself</strong>
+                    . By helping participants recognize aspects of displacement, estrangement, and longing within their own lives, the installation invites deeper empathy for those living migration in its more visible and literal forms.
                 </p>
-                <p>Artificial intelligence acts as a cultural mediator. Not as an optimizer, but as a translator — converting personal signals into symbolic narrative fragments and dynamic visual form.</p>
+                <p>Artificial intelligence acts here as a cultural translator. It does not rank or optimize people. It maps personal signals into symbolic stories and a shared visual landscape.</p>
             </div>
         </div>
     </section>
@@ -1723,7 +1786,7 @@
                 inside the 
                 <em>installation</em>
             </h2>
-            <p class="exp-lead">Each participant moves through a guided interaction — a sequence of reflective prompts designed to surface their relationship to movement, belonging, and the natural world.</p>
+            <p class="exp-lead">Each participant moves through a guided interaction: a sequence of reflective prompts designed to surface their relationship to movement, belonging, memory, and the natural world.</p>
         </div>
 
         <div class="exp-steps reveal">
@@ -1731,7 +1794,7 @@
                 <div class="exp-step-num">01</div>
                 <div class="exp-step-content">
                     <h3>Reflection Prompts</h3>
-                    <p>Participants respond to a set of carefully designed questions — not a survey, but an invitation to pause and locate oneself. Where do you feel at home? What have you left behind? What draws you back?</p>
+                    <p>Participants respond to a set of carefully designed questions — not a survey, but an invitation to pause and locate themselves. Where do you feel at home? What have you left behind? What kind of world still lives inside you? What draws you back into relationship?</p>
                 </div>
             </div>
             <div class="exp-connector"></div>
@@ -1739,7 +1802,7 @@
                 <div class="exp-step-num">02</div>
                 <div class="exp-step-content">
                     <h3>Emotional Signals</h3>
-                    <p>Beyond words, participants share emotional states and associations — sensations, values, images connected to movement, displacement, and connection to the living world.</p>
+                    <p>Beyond words, participants also share feelings, values, sensations, and images connected to movement, displacement, and the living world.</p>
                 </div>
             </div>
             <div class="exp-connector"></div>
@@ -1747,7 +1810,7 @@
                 <div class="exp-step-num">03</div>
                 <div class="exp-step-content">
                     <h3>Self-Positioning</h3>
-                    <p>Using these signals, the system helps each participant locate themselves within the field — not as a fixed point, but as a current position within an ongoing movement.</p>
+                    <p>Using these signals, the system helps each participant locate themselves within the field — not as a fixed identity, but as a current position within an ongoing movement.</p>
                 </div>
             </div>
             <div class="exp-connector"></div>
@@ -1755,7 +1818,7 @@
                 <div class="exp-step-num">04</div>
                 <div class="exp-step-content">
                     <h3>Narrative Fragment</h3>
-                    <p>AI generates a short symbolic narrative — personal yet archetypal — that reflects the participant's state back to them in a form that can be felt and shared.</p>
+                    <p>The system generates a short symbolic narrative that feels both personal and archetypal, reflecting the participant's experience back to them in a form that is resonant and shareable.</p>
                 </div>
             </div>
             <div class="exp-connector"></div>
@@ -1763,7 +1826,7 @@
                 <div class="exp-step-num">05</div>
                 <div class="exp-step-content">
                     <h3>Entering the Field</h3>
-                    <p>The participant's contribution joins the collective. Their point appears in the shared visual field — and the landscape shifts, accumulates, reveals new patterns.</p>
+                    <p>The participant's contribution joins the collective. Their point appears in the shared visual field, and the landscape begins to shift. Patterns gather. Tensions emerge. The group becomes visible to itself.</p>
                 </div>
             </div>
         </div>
@@ -1783,7 +1846,7 @@
                 <br>
                 <em>living landscape</em>
             </h2>
-            <p>Each participant finds their position within a shared coordinate system of experience.</p>
+            <p>Each participant finds their position within a shared coordinate system of experience — across two axes that map belonging and ecological relation.</p>
         </div>
 
         <div class="field-map reveal">
@@ -1793,26 +1856,26 @@
             <div class="axis h"></div>
             <div class="axis v"></div>
 
-            <div class="axis-label top">Rooted</div>
-            <div class="axis-label bottom">Displaced</div>
-            <div class="axis-label left">Integrated</div>
-            <div class="axis-label right">Fragmented</div>
+            <div class="axis-label top">Grounded</div>
+            <div class="axis-label bottom">Unmoored</div>
+            <div class="axis-label left">Reciprocal</div>
+            <div class="axis-label right">Estranged</div>
 
             <div class="field-state fs-rootint">
                 <div class="field-state-dot" style="animation-delay:0s;"></div>
-                <div class="field-state-name">Adaptation</div>
+                <div class="field-state-name">Kinship</div>
             </div>
             <div class="field-state fs-rootfrag">
                 <div class="field-state-dot" style="animation-delay:0.8s;"></div>
-                <div class="field-state-name">Rewilding</div>
+                <div class="field-state-name">Habitation</div>
             </div>
             <div class="field-state fs-dispint">
                 <div class="field-state-dot" style="animation-delay:1.6s;"></div>
-                <div class="field-state-name">Estrangement</div>
+                <div class="field-state-name">Wayfinding</div>
             </div>
             <div class="field-state fs-dispfrag">
                 <div class="field-state-dot" style="animation-delay:2.4s;"></div>
-                <div class="field-state-name">Dissolution</div>
+                <div class="field-state-name">Alienation</div>
             </div>
             <div class="field-state fs-center">
                 <div class="field-state-dot" style="background:var(--mist);animation-delay:1.2s;width:12px;height:12px;"></div>
@@ -1837,6 +1900,32 @@
                 <p>Where individual points gather into patterns — clusters, tensions, and distributions that reveal the collective emotional climate of a group.</p>
             </div>
         </div>
+        <div class="field-legend reveal">
+            <div class="fl-header">The regions of the field</div>
+            <div class="fl-items">
+                <div class="fl-item">
+                    <div class="fl-name">Kinship</div>
+                    <div class="fl-desc">Grounded and reciprocal. A condition of living relation with place, memory, and the more-than-human world.</div>
+                </div>
+                <div class="fl-item">
+                    <div class="fl-name">Habitation</div>
+                    <div class="fl-desc">Grounded, but estranged. One may be settled somewhere without being in reciprocal relationship to the life of that place.</div>
+                </div>
+                <div class="fl-item">
+                    <div class="fl-name">Wayfinding</div>
+                    <div class="fl-desc">Unmoored, yet still in active relationship. The space of people in motion, in transition, or between worlds — still carrying living threads of reciprocity, memory, and response.</div>
+                </div>
+                <div class="fl-item">
+                    <div class="fl-name">Alienation</div>
+                    <div class="fl-desc">Unmoored and estranged. A condition of dislocation in which both place and relationship feel difficult to access.</div>
+                </div>
+                <div class="fl-item fl-item--center">
+                    <div class="fl-name">Threshold</div>
+                    <div class="fl-desc">The shifting center where positions are not fixed. A zone of transition, reorientation, and possible transformation.</div>
+                </div>
+            </div>
+        </div>
+
     </section>
 
     <!-- SERIES -->
@@ -1857,7 +1946,7 @@
                 <br>
                 <em>Many questions.</em>
             </h2>
-            <p class="series-lead">StoryField is not a one-off installation — it is a methodology. The same core mechanics are applied to different urgent global issues, creating a consistent framework for making complex human perspectives visible and collectively understandable.</p>
+            <p class="series-lead">StoryField is not a one-off installation. It is a transferable method. The same core method can be applied to different urgent global issues, creating a consistent framework for making complex human perspectives visible, legible, and collectively understandable.</p>
         </div>
 
         <div class="series-grid reveal">
@@ -1865,7 +1954,7 @@
                 <div class="series-card-num">01</div>
                 <div class="series-card-tag">Completed · WXO 2026, London</div>
                 <h3>AI & Humanity</h3>
-                <p>The first iteration of StoryField explored how people relate to artificial intelligence — as tool, collaborator, mirror, or threat. Developed as an MVP at London Experience Week 2026, it established the field methodology and narrative translation system.</p>
+                <p>The first iteration of StoryField explored how people relate to artificial intelligence — as tool, collaborator, mirror, or threat. Developed as an MVP at London Experience Week 2026, it established the field methodology and real-time narrative translation system.</p>
                 <div class="series-card-field">
                     Field dimensions: 
                     <em>Trust ↔ Fear · Dependence ↔ Agency</em>
@@ -1875,17 +1964,17 @@
                 <div class="series-card-num">02</div>
                 <div class="series-card-tag">Current · CultTech 2026</div>
                 <h3>Migration & Memory</h3>
-                <p>The second iteration extends the methodology to ecological belonging and identity — exploring migration not only across borders but away from direct relationship with the natural world.</p>
+                <p>The second iteration extends the method into questions of ecological belonging, disconnection, and migration — not only across borders, but away from direct relationship with the living world.</p>
                 <div class="series-card-field">
                     Field dimensions: 
-                    <em>Rooted ↔ Displaced · Integrated ↔ Fragmented</em>
+                    <em>Grounded ↔ Unmoored · Reciprocal ↔ Estranged</em>
                 </div>
             </div>
             <div class="series-card series-card--future">
                 <div class="series-card-num">03+</div>
                 <div class="series-card-tag">Future iterations</div>
                 <h3>New Global Issues</h3>
-                <p>The StoryField system is designed to scale — to be applied to any urgent, complex human question. Climate grief, economic precarity, cultural erasure. Each topic becomes a new field; the methodology remains constant.</p>
+                <p>The StoryField system is designed to travel. Climate grief, economic precarity, cultural erasure, civic fragmentation, spiritual disconnection — each question can become a new field. The method remains consistent. The content shifts with the world.</p>
                 <div class="series-card-field">
                     Field dimensions: 
                     <em>defined per topic</em>
@@ -1894,7 +1983,7 @@
         </div>
 
         <div class="series-mechanics reveal">
-            <div class="sm-label">The mechanics stay the same across all iterations</div>
+            <div class="sm-label">The method stays the same across all iterations</div>
             <div class="sm-flow">
                 <div class="sm-node">Guided input</div>
                 <div class="sm-arrow">→</div>
@@ -1904,7 +1993,7 @@
                 <div class="sm-arrow">→</div>
                 <div class="sm-node">Living field</div>
                 <div class="sm-arrow">→</div>
-                <div class="sm-node">Weather Report</div>
+                <div class="sm-node">Collective Weather Report</div>
             </div>
         </div>
     </section>
@@ -1920,12 +2009,8 @@
                     to 
                     <em>collective recognition</em>
                 </h2>
-                <p>
-                    Participants encounter their own experience within a larger field of perspectives. By seeing their position alongside others, they begin to recognize that what feels personal or isolated is often part of a 
-                    <em>broader, shared condition</em>
-                    .
-                </p>
-                <p>The installation does not prescribe conclusions. It offers a new perspective — and opens space for reflection, reorientation, and a renewed sense of connection.</p>
+                <p>Participants encounter their own experience within a larger field of perspectives. By seeing their position alongside others, they begin to recognize that what feels personal, private, or isolated is often part of a broader shared condition.</p>
+                <p>The installation does not prescribe conclusions. It creates a new kind of collective legibility. It opens space for reflection, reorientation, dialogue, and renewed connection.</p>
                 <div class="impact-shifts">
                     <div class="shift-item">
                         <span class="shift-arrow">→</span>
@@ -1946,9 +2031,9 @@
             </div>
             <div class="impact-right reveal">
                 <div class="weather-report">
-                    <div class="wr-label">Key Output — StoryField Weather Report</div>
+                    <div class="wr-label">Key Output — StoryField Collective Weather Report</div>
                     <div class="wr-title">"A synthesis of emotional climate, dominant patterns, and key tensions present in the field"</div>
-                    <div class="wr-body">Each iteration culminates in a Weather Report — translating the collective state of participants into a format that can be reflected upon, shared, and used for further inquiry. It is simultaneously a document, a sensing instrument, and a collective portrait.</div>
+                    <div class="wr-body">Each iteration culminates in a Collective Weather Report: a synthesis of the group's emotional climate, recurring patterns, and key tensions. It can be reflected on, shared, and used for dialogue, reflection, and future action. By making many lived perspectives visible at once, it builds shared understanding so that decentralized, value-aligned action can emerge. It is at once a document, a sensing instrument, and a collective portrait.</div>
                     <div class="wr-tags">
                         <div class="wr-tag">Emotional Climate</div>
                         <div class="wr-tag">Collective Patterns</div>
@@ -1978,11 +2063,11 @@
                     <em>meaning-making</em>
                 </h2>
                 <p>
-                    Rather than framing AI as an optimizer or an efficiency tool, StoryField proposes a different use — as a 
-                    <em>cultural interface</em>
+                    Rather than framing AI as an optimizer or an efficiency tool, StoryField proposes a different use: as a 
+                    <em>cultural translator</em>
                      that helps make human experience visible, relational, and collectively understandable.
                 </p>
-                <p>AI functions not as an analyst but as a translator: taking personal emotional signals and transforming them into symbolic narrative forms that can be felt, recognized, and shared.</p>
+                <p>AI functions here not as an analyst standing outside the field, but as a participant in translation. It receives emotional signals, values, and associations, and helps shape them into symbolic forms that can be felt, recognized, and shared.</p>
             </div>
             <div class="ai-right reveal">
                 <div class="ai-features">
@@ -2035,7 +2120,7 @@
                 <br>
                 <em>research to field</em>
             </h2>
-            <p>A structured methodology that moves from conceptual framing through to live presentation and collective synthesis.</p>
+            <p>A structured method that moves from conceptual framing through to live presentation and collective synthesis.</p>
         </div>
 
         <div class="phases reveal">
@@ -2061,7 +2146,7 @@
                 <div class="phase-dot"></div>
                 <div class="phase-num">Phase 04</div>
                 <h3>Installation Development</h3>
-                <p>Integration of technical components into a cohesive installation. Finalization of visual field, interface, and spatial design.</p>
+                <p>Integration of technical components into a cohesive live installation. Finalization of interface, collective field, and spatial experience.</p>
             </div>
             <div class="phase">
                 <div class="phase-dot"></div>
@@ -2084,7 +2169,7 @@
 
         <div class="engine-grid">
             <div class="engine-left reveal">
-                <div class="section-label">The Engine</div>
+                <div class="section-label">StoryHeart Engine</div>
                 <h2>
                     An established
                     <br>
@@ -2092,17 +2177,17 @@
                     <em>ready to run</em>
                 </h2>
                 <p>
-                    We already have an established framework and an engine trained in collaboration with IT architect 
+                    We already have an established StoryField framework and a working engine developed in collaboration with IT architect 
                     <strong>Aaron Chi</strong>
                     .
                 </p>
-                <p>The engine is programmed to generate a personalized visual avatar and a fable that reflect the participant's mirrored profile — based on their responses during the experience, generated in real time.</p>
+                <p>The engine is designed to generate a personalized visual avatar and a fable that reflect the participant's mirrored profile in real time, based on their responses during the experience.</p>
                 <p>The project envisions a collective projected mural in which participants' stories are reflected through metaphor and through the artistic lens of a selected artist.</p>
 
                 <div class="prototype-link reveal">
                     <div class="proto-label">Live prototype</div>
                     <a href="https://www.storyfield.net" target="_blank" class="proto-url">storyfield.net →</a>
-                    <div class="proto-desc">Users answer a short set of questions and receive a personalized visual artifact generated from their responses in real time.</div>
+                    <div class="proto-desc">A current prototype allows users to answer a short set of questions and receive a personalized visual artifact generated from their responses in real time.</div>
                 </div>
             </div>
 
@@ -2132,7 +2217,7 @@
                     <div class="ef-item">
                         <div class="ef-icon">◓</div>
                         <div>
-                            <h4>A Network of Collaborators</h4>
+                            <h4>Radiant IRIS Collective</h4>
                             <p>Over 10 years, we've built a vast pool of talented collaborators. For each project, we select those who best fit the specific context — artists, architects, researchers, facilitators.</p>
                         </div>
                     </div>
@@ -2152,7 +2237,7 @@
                     to a 
                     <em>360° dome</em>
                 </h2>
-                <p class="scale-lead">The technical setup for implementing StoryField can operate at radically different scales — from the most intimate to the monumental.</p>
+                <p class="scale-lead">The technical setup for implementing StoryField can operate at radically different scales — from the most intimate to the monumental. The method stays consistent. The container can change.</p>
             </div>
 
             <div class="scale-spectrum reveal">
@@ -2160,7 +2245,7 @@
                     <div class="scale-num">01</div>
                     <div class="scale-icon">📱</div>
                     <h3>Minimal</h3>
-                    <p>A participant's phone and a single screen. Portable, deployable anywhere, requiring minimal infrastructure.</p>
+                    <p>A participant's phone and a single screen. Portable, lightweight, and deployable almost anywhere.</p>
                 </div>
                 <div class="scale-connector"></div>
                 <div class="scale-item">
@@ -2193,9 +2278,9 @@
             <div class="team-header reveal">
                 <div class="section-label">The Team</div>
                 <h2>
-                    Who brings
+                    Radiant IRIS Collective
                     <br>
-                    <em>StoryField to life</em>
+                    <em>brings StoryField to life</em>
                 </h2>
             </div>
 
@@ -2215,12 +2300,6 @@
                     <div class="tm-name">Anastasia Nesterova</div>
                     <div class="tm-bar"></div>
                 </div>
-            </div>
-
-            <div class="team-collab reveal">
-                <div class="tc-label">Technical Partner</div>
-                <div class="tc-name">Aaron Chi — IT Architect</div>
-                <div class="tc-desc">Co-developer of the StoryField engine and generative real-time system</div>
             </div>
         </div>
     </section>
